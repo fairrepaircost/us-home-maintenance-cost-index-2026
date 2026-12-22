@@ -1,0 +1,211 @@
+[
+  {
+    "slug": "septic-tank-pumping-cost",
+    "shortName": "Septic Tank Pumping",
+    "tradeKey": "plumbing",
+    "baseEquipmentUsd": 165,
+    "baseLaborHours": 1.5,
+    "overheadFactor": 1.22,
+    "permitFraction": 0.15,
+    "baseDisposalUsd": 115,
+    "spreadLowFactor": 0.84,
+    "spreadHighFactor": 1.22,
+    "modeledNationalDefault": {
+      "lowUsd": 405,
+      "medianUsd": 485,
+      "highUsd": 590
+    },
+    "maintenanceInterval": "Every 3–5 years (EPA baseline)",
+    "url": "https://fairrepaircost.com/calculators/septic-tank-pumping-cost/"
+  },
+  {
+    "slug": "chimney-sweep-cost",
+    "shortName": "Chimney Sweep",
+    "tradeKey": "general",
+    "baseEquipmentUsd": 55,
+    "baseLaborHours": 1.4,
+    "overheadFactor": 1.24,
+    "permitFraction": 0,
+    "baseDisposalUsd": 15,
+    "spreadLowFactor": 0.82,
+    "spreadHighFactor": 1.25,
+    "modeledNationalDefault": {
+      "lowUsd": 170,
+      "medianUsd": 210,
+      "highUsd": 265
+    },
+    "maintenanceInterval": "Annually before burning season (NFPA 211)",
+    "url": "https://fairrepaircost.com/calculators/chimney-sweep-cost/"
+  },
+  {
+    "slug": "gutter-cleaning-cost",
+    "shortName": "Gutter Cleaning",
+    "tradeKey": "grounds",
+    "baseEquipmentUsd": 35,
+    "baseLaborHours": 1.5,
+    "overheadFactor": 1.2,
+    "permitFraction": 0,
+    "baseDisposalUsd": 18,
+    "spreadLowFactor": 0.84,
+    "spreadHighFactor": 1.24,
+    "modeledNationalDefault": {
+      "lowUsd": 195,
+      "medianUsd": 235,
+      "highUsd": 290
+    },
+    "maintenanceInterval": "Twice per year (Spring & Fall)",
+    "url": "https://fairrepaircost.com/calculators/gutter-cleaning-cost/"
+  },
+  {
+    "slug": "air-duct-cleaning-cost",
+    "shortName": "Air Duct Cleaning",
+    "tradeKey": "hvac",
+    "baseEquipmentUsd": 135,
+    "baseLaborHours": 2.8,
+    "overheadFactor": 1.24,
+    "permitFraction": 0,
+    "baseDisposalUsd": 20,
+    "spreadLowFactor": 0.84,
+    "spreadHighFactor": 1.24,
+    "modeledNationalDefault": {
+      "lowUsd": 415,
+      "medianUsd": 495,
+      "highUsd": 615
+    },
+    "maintenanceInterval": "As needed per EPA guidance (mold, pests, or heavy debris)",
+    "url": "https://fairrepaircost.com/calculators/air-duct-cleaning-cost/"
+  },
+  {
+    "slug": "dryer-vent-cleaning-cost",
+    "shortName": "Dryer Vent Cleaning",
+    "tradeKey": "hvac",
+    "baseEquipmentUsd": 40,
+    "baseLaborHours": 0.9,
+    "overheadFactor": 1.22,
+    "permitFraction": 0,
+    "baseDisposalUsd": 8,
+    "spreadLowFactor": 0.82,
+    "spreadHighFactor": 1.25,
+    "modeledNationalDefault": {
+      "lowUsd": 125,
+      "medianUsd": 155,
+      "highUsd": 195
+    },
+    "maintenanceInterval": "Annually (USFA fire-prevention standard)",
+    "url": "https://fairrepaircost.com/calculators/dryer-vent-cleaning-cost/"
+  },
+  {
+    "slug": "crawl-space-encapsulation-cost",
+    "shortName": "Crawl Space Encapsulation",
+    "tradeKey": "general",
+    "baseEquipmentUsd": 2650,
+    "baseLaborHours": 32,
+    "overheadFactor": 1.25,
+    "permitFraction": 1,
+    "baseDisposalUsd": 240,
+    "spreadLowFactor": 0.84,
+    "spreadHighFactor": 1.26,
+    "modeledNationalDefault": {
+      "lowUsd": 5190,
+      "medianUsd": 6180,
+      "highUsd": 7785
+    },
+    "maintenanceInterval": "Annual dehumidifier filter & seal check",
+    "url": "https://fairrepaircost.com/calculators/crawl-space-encapsulation-cost/"
+  },
+  {
+    "slug": "tree-removal-cost",
+    "shortName": "Tree Removal",
+    "tradeKey": "grounds",
+    "baseEquipmentUsd": 260,
+    "baseLaborHours": 5.5,
+    "overheadFactor": 1.28,
+    "permitFraction": 0.75,
+    "baseDisposalUsd": 110,
+    "spreadLowFactor": 0.8,
+    "spreadHighFactor": 1.32,
+    "modeledNationalDefault": {
+      "lowUsd": 820,
+      "medianUsd": 1025,
+      "highUsd": 1355
+    },
+    "maintenanceInterval": "Inspect hazardous canopy every 2–3 years",
+    "url": "https://fairrepaircost.com/calculators/tree-removal-cost/"
+  },
+  {
+    "slug": "french-drain-cost",
+    "shortName": "French Drain Installation",
+    "tradeKey": "grounds",
+    "baseEquipmentUsd": 1120,
+    "baseLaborHours": 16,
+    "overheadFactor": 1.24,
+    "permitFraction": 0.9,
+    "baseDisposalUsd": 195,
+    "spreadLowFactor": 0.82,
+    "spreadHighFactor": 1.28,
+    "modeledNationalDefault": {
+      "lowUsd": 2495,
+      "medianUsd": 3045,
+      "highUsd": 3900
+    },
+    "maintenanceInterval": "Flush catch basins & pop-up emitters annually",
+    "url": "https://fairrepaircost.com/calculators/french-drain-cost/"
+  },
+  {
+    "slug": "radon-mitigation-cost",
+    "shortName": "Radon Mitigation",
+    "tradeKey": "hvac",
+    "baseEquipmentUsd": 380,
+    "baseLaborHours": 7.5,
+    "overheadFactor": 1.22,
+    "permitFraction": 0.9,
+    "baseDisposalUsd": 35,
+    "spreadLowFactor": 0.84,
+    "spreadHighFactor": 1.32,
+    "modeledNationalDefault": {
+      "lowUsd": 1170,
+      "medianUsd": 1395,
+      "highUsd": 1840
+    },
+    "maintenanceInterval": "Re-test every 2 years (EPA baseline)",
+    "url": "https://fairrepaircost.com/calculators/radon-mitigation-cost/"
+  },
+  {
+    "slug": "sewer-line-camera-inspection-cost",
+    "shortName": "Sewer Camera Inspection",
+    "tradeKey": "plumbing",
+    "baseEquipmentUsd": 110,
+    "baseLaborHours": 1.6,
+    "overheadFactor": 1.24,
+    "permitFraction": 0,
+    "baseDisposalUsd": 20,
+    "spreadLowFactor": 0.82,
+    "spreadHighFactor": 1.34,
+    "modeledNationalDefault": {
+      "lowUsd": 275,
+      "medianUsd": 335,
+      "highUsd": 450
+    },
+    "maintenanceInterval": "Before buying a home or after recurring backups",
+    "url": "https://fairrepaircost.com/calculators/sewer-line-camera-inspection-cost/"
+  },
+  {
+    "slug": "backflow-testing-cost",
+    "shortName": "Backflow Testing",
+    "tradeKey": "plumbing",
+    "baseEquipmentUsd": 28,
+    "baseLaborHours": 0.75,
+    "overheadFactor": 1.2,
+    "permitFraction": 0.22,
+    "baseDisposalUsd": 0,
+    "spreadLowFactor": 0.72,
+    "spreadHighFactor": 1.38,
+    "modeledNationalDefault": {
+      "lowUsd": 100,
+      "medianUsd": 140,
+      "highUsd": 195
+    },
+    "maintenanceInterval": "Annually (Municipal Water Purveyor Rule)",
+    "url": "https://fairrepaircost.com/calculators/backflow-testing-cost/"
+  }
+]

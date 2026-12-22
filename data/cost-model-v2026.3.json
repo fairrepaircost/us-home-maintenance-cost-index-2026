@@ -1,0 +1,1394 @@
+{
+  "modelVersion": "2026.3",
+  "zipDatasetVersion": "usps-5digit-2026.2",
+  "blsRelease": "May 2024 BLS OEWS Table 1 National Median Hourly Wages (released April 2, 2025)",
+  "blsReleaseUrl": "https://www.bls.gov/news.release/archives/ocwage_04022025.htm",
+  "wageInflationFactor": 1.038,
+  "contractorBurdenFactor": 3.3,
+  "regionalIndexNote": "State labor multipliers (0.85x-1.38x) are FairRepairCost modeled regional indices applied to the official May 2024 BLS Table 1 national median hourly wages, not raw BLS state-by-occupation survey tables.",
+  "socCodes": {
+    "plumbing": {
+      "code": "47-2152",
+      "title": "Plumbers, Pipefitters, and Steamfitters",
+      "nationalBlsWageUsd": 30.27
+    },
+    "hvac": {
+      "code": "49-9021",
+      "title": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+      "nationalBlsWageUsd": 28.75
+    },
+    "grounds": {
+      "code": "37-3013",
+      "title": "Tree Trimmers and Pruners",
+      "nationalBlsWageUsd": 24.25
+    },
+    "general": {
+      "code": "49-9071",
+      "title": "Maintenance and Repair Workers, General",
+      "nationalBlsWageUsd": 23.38
+    }
+  },
+  "nationalBaseline": {
+    "code": "US",
+    "name": "US National Baseline",
+    "laborMultiplier": 1,
+    "blsHourlyWageUsd": {
+      "plumbing": 30.27,
+      "hvac": 28.75,
+      "grounds": 24.25,
+      "general": 23.38
+    },
+    "permitBaseUsd": 90,
+    "disposalFactor": 1
+  },
+  "crossBorderZipExceptions": {
+    "20101": {
+      "stateCode": "VA",
+      "note": "Dulles, VA"
+    },
+    "42223": {
+      "stateCode": "TN",
+      "note": "Fort Campbell, KY/TN border post"
+    },
+    "56901": {
+      "stateCode": "DC",
+      "note": "Washington, DC"
+    },
+    "71749": {
+      "stateCode": "AR",
+      "note": "Junction City, AR/LA border"
+    },
+    "73301": {
+      "stateCode": "TX",
+      "note": "Austin, TX"
+    },
+    "73344": {
+      "stateCode": "TX",
+      "note": "Austin, TX"
+    },
+    "73949": {
+      "stateCode": "OK",
+      "note": "Texhoma, OK"
+    },
+    "73960": {
+      "stateCode": "TX",
+      "note": "Texhoma, TX (Sherman County, uses OK 739 prefix)"
+    },
+    "83414": {
+      "stateCode": "WY",
+      "note": "Alta, WY (Teton County, uses ID 834 prefix)"
+    },
+    "88063": {
+      "stateCode": "NM",
+      "note": "Sunland Park, NM"
+    },
+    "88510": {
+      "stateCode": "TX",
+      "note": "El Paso, TX"
+    },
+    "02861": {
+      "stateCode": "RI",
+      "note": "Pawtucket, RI"
+    },
+    "02863": {
+      "stateCode": "RI",
+      "note": "Central Falls, RI"
+    },
+    "05501": {
+      "stateCode": "MA",
+      "note": "Andover, MA"
+    },
+    "05544": {
+      "stateCode": "MA",
+      "note": "Andover, MA"
+    },
+    "06390": {
+      "stateCode": "NY",
+      "note": "Fishers Island, NY (uses CT 063 prefix)"
+    }
+  },
+  "states": [
+    {
+      "code": "CA",
+      "name": "California",
+      "region": "West",
+      "laborMultiplier": 1.34,
+      "blsHourlyWageUsd": {
+        "plumbing": 40.56,
+        "hvac": 38.53,
+        "grounds": 32.5,
+        "general": 31.33
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 139,
+        "hvac": 132,
+        "grounds": 111,
+        "general": 107
+      },
+      "permitBaseUsd": 165,
+      "disposalFactor": 1.38,
+      "sampleZip": "94107"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "region": "South",
+      "laborMultiplier": 0.95,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.76,
+        "hvac": 27.31,
+        "grounds": 23.04,
+        "general": 22.21
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 99,
+        "hvac": 94,
+        "grounds": 79,
+        "general": 76
+      },
+      "permitBaseUsd": 85,
+      "disposalFactor": 0.94,
+      "sampleZip": "78701"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "region": "South",
+      "laborMultiplier": 0.96,
+      "blsHourlyWageUsd": {
+        "plumbing": 29.06,
+        "hvac": 27.6,
+        "grounds": 23.28,
+        "general": 22.44
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 100,
+        "hvac": 95,
+        "grounds": 80,
+        "general": 77
+      },
+      "permitBaseUsd": 95,
+      "disposalFactor": 1.02,
+      "sampleZip": "33131"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "region": "Northeast",
+      "laborMultiplier": 1.32,
+      "blsHourlyWageUsd": {
+        "plumbing": 39.96,
+        "hvac": 37.95,
+        "grounds": 32.01,
+        "general": 30.86
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 137,
+        "hvac": 130,
+        "grounds": 110,
+        "general": 106
+      },
+      "permitBaseUsd": 150,
+      "disposalFactor": 1.32,
+      "sampleZip": "10016"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "region": "Midwest",
+      "laborMultiplier": 1.14,
+      "blsHourlyWageUsd": {
+        "plumbing": 34.51,
+        "hvac": 32.77,
+        "grounds": 27.64,
+        "general": 26.65
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 118,
+        "hvac": 112,
+        "grounds": 95,
+        "general": 91
+      },
+      "permitBaseUsd": 110,
+      "disposalFactor": 1.1,
+      "sampleZip": "60611"
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "region": "South",
+      "laborMultiplier": 0.88,
+      "blsHourlyWageUsd": {
+        "plumbing": 26.64,
+        "hvac": 25.3,
+        "grounds": 21.34,
+        "general": 20.57
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 91,
+        "hvac": 87,
+        "grounds": 73,
+        "general": 70
+      },
+      "permitBaseUsd": 65,
+      "disposalFactor": 0.88,
+      "sampleZip": "35203"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "region": "West",
+      "laborMultiplier": 1.36,
+      "blsHourlyWageUsd": {
+        "plumbing": 41.17,
+        "hvac": 39.1,
+        "grounds": 32.98,
+        "general": 31.8
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 141,
+        "hvac": 134,
+        "grounds": 113,
+        "general": 109
+      },
+      "permitBaseUsd": 130,
+      "disposalFactor": 1.35,
+      "sampleZip": "99501"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "region": "West",
+      "laborMultiplier": 0.99,
+      "blsHourlyWageUsd": {
+        "plumbing": 29.97,
+        "hvac": 28.46,
+        "grounds": 24.01,
+        "general": 23.15
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 103,
+        "hvac": 97,
+        "grounds": 82,
+        "general": 79
+      },
+      "permitBaseUsd": 85,
+      "disposalFactor": 0.96,
+      "sampleZip": "85004"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "region": "South",
+      "laborMultiplier": 0.86,
+      "blsHourlyWageUsd": {
+        "plumbing": 26.03,
+        "hvac": 24.72,
+        "grounds": 20.86,
+        "general": 20.11
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 89,
+        "hvac": 85,
+        "grounds": 71,
+        "general": 69
+      },
+      "permitBaseUsd": 65,
+      "disposalFactor": 0.88,
+      "sampleZip": "72201"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "region": "West",
+      "laborMultiplier": 1.13,
+      "blsHourlyWageUsd": {
+        "plumbing": 34.21,
+        "hvac": 32.49,
+        "grounds": 27.4,
+        "general": 26.42
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 117,
+        "hvac": 111,
+        "grounds": 94,
+        "general": 90
+      },
+      "permitBaseUsd": 110,
+      "disposalFactor": 1.08,
+      "sampleZip": "80202"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "region": "Northeast",
+      "laborMultiplier": 1.24,
+      "blsHourlyWageUsd": {
+        "plumbing": 37.53,
+        "hvac": 35.65,
+        "grounds": 30.07,
+        "general": 28.99
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 129,
+        "hvac": 122,
+        "grounds": 103,
+        "general": 99
+      },
+      "permitBaseUsd": 130,
+      "disposalFactor": 1.22,
+      "sampleZip": "06103"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "region": "South",
+      "laborMultiplier": 1.06,
+      "blsHourlyWageUsd": {
+        "plumbing": 32.09,
+        "hvac": 30.48,
+        "grounds": 25.71,
+        "general": 24.78
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 110,
+        "hvac": 104,
+        "grounds": 88,
+        "general": 85
+      },
+      "permitBaseUsd": 95,
+      "disposalFactor": 1.04,
+      "sampleZip": "19801"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "region": "South",
+      "laborMultiplier": 1.29,
+      "blsHourlyWageUsd": {
+        "plumbing": 39.05,
+        "hvac": 37.09,
+        "grounds": 31.28,
+        "general": 30.16
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 134,
+        "hvac": 127,
+        "grounds": 107,
+        "general": 103
+      },
+      "permitBaseUsd": 155,
+      "disposalFactor": 1.26,
+      "sampleZip": "20001"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "region": "South",
+      "laborMultiplier": 0.94,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.45,
+        "hvac": 27.02,
+        "grounds": 22.79,
+        "general": 21.98
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 97,
+        "hvac": 93,
+        "grounds": 78,
+        "general": 75
+      },
+      "permitBaseUsd": 80,
+      "disposalFactor": 0.94,
+      "sampleZip": "30309"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "region": "West",
+      "laborMultiplier": 1.38,
+      "blsHourlyWageUsd": {
+        "plumbing": 41.77,
+        "hvac": 39.67,
+        "grounds": 33.46,
+        "general": 32.26
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 143,
+        "hvac": 136,
+        "grounds": 115,
+        "general": 111
+      },
+      "permitBaseUsd": 150,
+      "disposalFactor": 1.4,
+      "sampleZip": "96813"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "region": "West",
+      "laborMultiplier": 0.97,
+      "blsHourlyWageUsd": {
+        "plumbing": 29.36,
+        "hvac": 27.89,
+        "grounds": 23.52,
+        "general": 22.68
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 101,
+        "hvac": 96,
+        "grounds": 81,
+        "general": 78
+      },
+      "permitBaseUsd": 80,
+      "disposalFactor": 0.95,
+      "sampleZip": "83702"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "region": "Midwest",
+      "laborMultiplier": 0.95,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.76,
+        "hvac": 27.31,
+        "grounds": 23.04,
+        "general": 22.21
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 99,
+        "hvac": 94,
+        "grounds": 79,
+        "general": 76
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.94,
+      "sampleZip": "46204"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "region": "Midwest",
+      "laborMultiplier": 0.95,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.76,
+        "hvac": 27.31,
+        "grounds": 23.04,
+        "general": 22.21
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 99,
+        "hvac": 94,
+        "grounds": 79,
+        "general": 76
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.93,
+      "sampleZip": "50309"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "region": "Midwest",
+      "laborMultiplier": 0.93,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.15,
+        "hvac": 26.74,
+        "grounds": 22.55,
+        "general": 21.74
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 96,
+        "hvac": 92,
+        "grounds": 77,
+        "general": 74
+      },
+      "permitBaseUsd": 70,
+      "disposalFactor": 0.91,
+      "sampleZip": "66210"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "region": "South",
+      "laborMultiplier": 0.91,
+      "blsHourlyWageUsd": {
+        "plumbing": 27.55,
+        "hvac": 26.16,
+        "grounds": 22.07,
+        "general": 21.28
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 94,
+        "hvac": 90,
+        "grounds": 76,
+        "general": 73
+      },
+      "permitBaseUsd": 70,
+      "disposalFactor": 0.9,
+      "sampleZip": "40202"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "region": "South",
+      "laborMultiplier": 0.9,
+      "blsHourlyWageUsd": {
+        "plumbing": 27.24,
+        "hvac": 25.88,
+        "grounds": 21.82,
+        "general": 21.04
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 93,
+        "hvac": 89,
+        "grounds": 75,
+        "general": 72
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.93,
+      "sampleZip": "70112"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "region": "Northeast",
+      "laborMultiplier": 1.06,
+      "blsHourlyWageUsd": {
+        "plumbing": 32.09,
+        "hvac": 30.48,
+        "grounds": 25.71,
+        "general": 24.78
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 110,
+        "hvac": 104,
+        "grounds": 88,
+        "general": 85
+      },
+      "permitBaseUsd": 90,
+      "disposalFactor": 1.05,
+      "sampleZip": "04101"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "region": "South",
+      "laborMultiplier": 1.15,
+      "blsHourlyWageUsd": {
+        "plumbing": 34.81,
+        "hvac": 33.06,
+        "grounds": 27.89,
+        "general": 26.89
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 119,
+        "hvac": 113,
+        "grounds": 96,
+        "general": 92
+      },
+      "permitBaseUsd": 115,
+      "disposalFactor": 1.14,
+      "sampleZip": "21201"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "region": "Northeast",
+      "laborMultiplier": 1.31,
+      "blsHourlyWageUsd": {
+        "plumbing": 39.65,
+        "hvac": 37.66,
+        "grounds": 31.77,
+        "general": 30.63
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 136,
+        "hvac": 129,
+        "grounds": 109,
+        "general": 105
+      },
+      "permitBaseUsd": 145,
+      "disposalFactor": 1.28,
+      "sampleZip": "02116"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "region": "Midwest",
+      "laborMultiplier": 1.02,
+      "blsHourlyWageUsd": {
+        "plumbing": 30.88,
+        "hvac": 29.32,
+        "grounds": 24.73,
+        "general": 23.85
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 106,
+        "hvac": 100,
+        "grounds": 85,
+        "general": 82
+      },
+      "permitBaseUsd": 85,
+      "disposalFactor": 0.99,
+      "sampleZip": "48226"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "region": "Midwest",
+      "laborMultiplier": 1.12,
+      "blsHourlyWageUsd": {
+        "plumbing": 33.9,
+        "hvac": 32.2,
+        "grounds": 27.16,
+        "general": 26.19
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 116,
+        "hvac": 110,
+        "grounds": 93,
+        "general": 90
+      },
+      "permitBaseUsd": 95,
+      "disposalFactor": 1.07,
+      "sampleZip": "55401"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "region": "South",
+      "laborMultiplier": 0.85,
+      "blsHourlyWageUsd": {
+        "plumbing": 25.73,
+        "hvac": 24.44,
+        "grounds": 20.61,
+        "general": 19.87
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 88,
+        "hvac": 84,
+        "grounds": 71,
+        "general": 68
+      },
+      "permitBaseUsd": 60,
+      "disposalFactor": 0.86,
+      "sampleZip": "39201"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "region": "Midwest",
+      "laborMultiplier": 0.96,
+      "blsHourlyWageUsd": {
+        "plumbing": 29.06,
+        "hvac": 27.6,
+        "grounds": 23.28,
+        "general": 22.44
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 100,
+        "hvac": 95,
+        "grounds": 80,
+        "general": 77
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.94,
+      "sampleZip": "63101"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "region": "West",
+      "laborMultiplier": 1.04,
+      "blsHourlyWageUsd": {
+        "plumbing": 31.48,
+        "hvac": 29.9,
+        "grounds": 25.22,
+        "general": 24.32
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 108,
+        "hvac": 102,
+        "grounds": 86,
+        "general": 83
+      },
+      "permitBaseUsd": 85,
+      "disposalFactor": 1.01,
+      "sampleZip": "59715"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "region": "Midwest",
+      "laborMultiplier": 0.96,
+      "blsHourlyWageUsd": {
+        "plumbing": 29.06,
+        "hvac": 27.6,
+        "grounds": 23.28,
+        "general": 22.44
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 100,
+        "hvac": 95,
+        "grounds": 80,
+        "general": 77
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.94,
+      "sampleZip": "68102"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "region": "West",
+      "laborMultiplier": 1.1,
+      "blsHourlyWageUsd": {
+        "plumbing": 33.3,
+        "hvac": 31.63,
+        "grounds": 26.68,
+        "general": 25.72
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 114,
+        "hvac": 108,
+        "grounds": 91,
+        "general": 88
+      },
+      "permitBaseUsd": 100,
+      "disposalFactor": 1.06,
+      "sampleZip": "89101"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "region": "Northeast",
+      "laborMultiplier": 1.12,
+      "blsHourlyWageUsd": {
+        "plumbing": 33.9,
+        "hvac": 32.2,
+        "grounds": 27.16,
+        "general": 26.19
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 116,
+        "hvac": 110,
+        "grounds": 93,
+        "general": 90
+      },
+      "permitBaseUsd": 100,
+      "disposalFactor": 1.1,
+      "sampleZip": "03101"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "region": "Northeast",
+      "laborMultiplier": 1.24,
+      "blsHourlyWageUsd": {
+        "plumbing": 37.53,
+        "hvac": 35.65,
+        "grounds": 30.07,
+        "general": 28.99
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 129,
+        "hvac": 122,
+        "grounds": 103,
+        "general": 99
+      },
+      "permitBaseUsd": 135,
+      "disposalFactor": 1.24,
+      "sampleZip": "07030"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "region": "West",
+      "laborMultiplier": 0.93,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.15,
+        "hvac": 26.74,
+        "grounds": 22.55,
+        "general": 21.74
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 96,
+        "hvac": 92,
+        "grounds": 77,
+        "general": 74
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.92,
+      "sampleZip": "87102"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "region": "South",
+      "laborMultiplier": 0.95,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.76,
+        "hvac": 27.31,
+        "grounds": 23.04,
+        "general": 22.21
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 99,
+        "hvac": 94,
+        "grounds": 79,
+        "general": 76
+      },
+      "permitBaseUsd": 80,
+      "disposalFactor": 0.96,
+      "sampleZip": "27601"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "region": "Midwest",
+      "laborMultiplier": 1.01,
+      "blsHourlyWageUsd": {
+        "plumbing": 30.57,
+        "hvac": 29.04,
+        "grounds": 24.49,
+        "general": 23.61
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 105,
+        "hvac": 99,
+        "grounds": 84,
+        "general": 81
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.97,
+      "sampleZip": "58102"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "region": "Midwest",
+      "laborMultiplier": 0.96,
+      "blsHourlyWageUsd": {
+        "plumbing": 29.06,
+        "hvac": 27.6,
+        "grounds": 23.28,
+        "general": 22.44
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 100,
+        "hvac": 95,
+        "grounds": 80,
+        "general": 77
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.95,
+      "sampleZip": "43215"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "region": "South",
+      "laborMultiplier": 0.89,
+      "blsHourlyWageUsd": {
+        "plumbing": 26.94,
+        "hvac": 25.59,
+        "grounds": 21.58,
+        "general": 20.81
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 92,
+        "hvac": 88,
+        "grounds": 74,
+        "general": 71
+      },
+      "permitBaseUsd": 65,
+      "disposalFactor": 0.89,
+      "sampleZip": "73102"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "region": "West",
+      "laborMultiplier": 1.19,
+      "blsHourlyWageUsd": {
+        "plumbing": 36.02,
+        "hvac": 34.21,
+        "grounds": 28.86,
+        "general": 27.82
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 123,
+        "hvac": 117,
+        "grounds": 99,
+        "general": 95
+      },
+      "permitBaseUsd": 120,
+      "disposalFactor": 1.18,
+      "sampleZip": "97204"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "region": "Northeast",
+      "laborMultiplier": 1.05,
+      "blsHourlyWageUsd": {
+        "plumbing": 31.78,
+        "hvac": 30.19,
+        "grounds": 25.46,
+        "general": 24.55
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 109,
+        "hvac": 103,
+        "grounds": 87,
+        "general": 84
+      },
+      "permitBaseUsd": 95,
+      "disposalFactor": 1.06,
+      "sampleZip": "19103"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "region": "Northeast",
+      "laborMultiplier": 1.18,
+      "blsHourlyWageUsd": {
+        "plumbing": 35.72,
+        "hvac": 33.92,
+        "grounds": 28.61,
+        "general": 27.59
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 122,
+        "hvac": 116,
+        "grounds": 98,
+        "general": 95
+      },
+      "permitBaseUsd": 120,
+      "disposalFactor": 1.18,
+      "sampleZip": "02903"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "region": "South",
+      "laborMultiplier": 0.91,
+      "blsHourlyWageUsd": {
+        "plumbing": 27.55,
+        "hvac": 26.16,
+        "grounds": 22.07,
+        "general": 21.28
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 94,
+        "hvac": 90,
+        "grounds": 76,
+        "general": 73
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.92,
+      "sampleZip": "29401"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "region": "Midwest",
+      "laborMultiplier": 0.93,
+      "blsHourlyWageUsd": {
+        "plumbing": 28.15,
+        "hvac": 26.74,
+        "grounds": 22.55,
+        "general": 21.74
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 96,
+        "hvac": 92,
+        "grounds": 77,
+        "general": 74
+      },
+      "permitBaseUsd": 70,
+      "disposalFactor": 0.91,
+      "sampleZip": "57104"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "region": "South",
+      "laborMultiplier": 0.92,
+      "blsHourlyWageUsd": {
+        "plumbing": 27.85,
+        "hvac": 26.45,
+        "grounds": 22.31,
+        "general": 21.51
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 95,
+        "hvac": 91,
+        "grounds": 76,
+        "general": 74
+      },
+      "permitBaseUsd": 70,
+      "disposalFactor": 0.91,
+      "sampleZip": "37203"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "region": "West",
+      "laborMultiplier": 1.03,
+      "blsHourlyWageUsd": {
+        "plumbing": 31.18,
+        "hvac": 29.61,
+        "grounds": 24.98,
+        "general": 24.08
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 107,
+        "hvac": 101,
+        "grounds": 86,
+        "general": 82
+      },
+      "permitBaseUsd": 90,
+      "disposalFactor": 0.99,
+      "sampleZip": "84101"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "region": "Northeast",
+      "laborMultiplier": 1.08,
+      "blsHourlyWageUsd": {
+        "plumbing": 32.69,
+        "hvac": 31.05,
+        "grounds": 26.19,
+        "general": 25.25
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 112,
+        "hvac": 106,
+        "grounds": 90,
+        "general": 86
+      },
+      "permitBaseUsd": 95,
+      "disposalFactor": 1.06,
+      "sampleZip": "05401"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "region": "South",
+      "laborMultiplier": 1.04,
+      "blsHourlyWageUsd": {
+        "plumbing": 31.48,
+        "hvac": 29.9,
+        "grounds": 25.22,
+        "general": 24.32
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 108,
+        "hvac": 102,
+        "grounds": 86,
+        "general": 83
+      },
+      "permitBaseUsd": 95,
+      "disposalFactor": 1.04,
+      "sampleZip": "22201"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "region": "West",
+      "laborMultiplier": 1.25,
+      "blsHourlyWageUsd": {
+        "plumbing": 37.84,
+        "hvac": 35.94,
+        "grounds": 30.31,
+        "general": 29.22
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 130,
+        "hvac": 123,
+        "grounds": 104,
+        "general": 100
+      },
+      "permitBaseUsd": 135,
+      "disposalFactor": 1.26,
+      "sampleZip": "98101"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "region": "South",
+      "laborMultiplier": 0.87,
+      "blsHourlyWageUsd": {
+        "plumbing": 26.33,
+        "hvac": 25.01,
+        "grounds": 21.1,
+        "general": 20.34
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 90,
+        "hvac": 86,
+        "grounds": 72,
+        "general": 70
+      },
+      "permitBaseUsd": 65,
+      "disposalFactor": 0.88,
+      "sampleZip": "25301"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "region": "Midwest",
+      "laborMultiplier": 1.03,
+      "blsHourlyWageUsd": {
+        "plumbing": 31.18,
+        "hvac": 29.61,
+        "grounds": 24.98,
+        "general": 24.08
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 107,
+        "hvac": 101,
+        "grounds": 86,
+        "general": 82
+      },
+      "permitBaseUsd": 85,
+      "disposalFactor": 1,
+      "sampleZip": "53202"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "region": "West",
+      "laborMultiplier": 1,
+      "blsHourlyWageUsd": {
+        "plumbing": 30.27,
+        "hvac": 28.75,
+        "grounds": 24.25,
+        "general": 23.38
+      },
+      "derivedLoadedShopHourlyUsd": {
+        "plumbing": 104,
+        "hvac": 98,
+        "grounds": 83,
+        "general": 80
+      },
+      "permitBaseUsd": 75,
+      "disposalFactor": 0.96,
+      "sampleZip": "82001"
+    }
+  ],
+  "services": [
+    {
+      "slug": "septic-tank-pumping-cost",
+      "shortName": "Septic Tank Pumping",
+      "tradeKey": "plumbing",
+      "baseEquipmentUsd": 165,
+      "baseLaborHours": 1.5,
+      "overheadFactor": 1.22,
+      "permitFraction": 0.15,
+      "baseDisposalUsd": 115,
+      "spreadLowFactor": 0.84,
+      "spreadHighFactor": 1.22,
+      "modeledNationalDefault": {
+        "lowUsd": 405,
+        "medianUsd": 485,
+        "highUsd": 590
+      },
+      "maintenanceInterval": "Every 3–5 years (EPA baseline)",
+      "url": "https://fairrepaircost.com/calculators/septic-tank-pumping-cost/"
+    },
+    {
+      "slug": "chimney-sweep-cost",
+      "shortName": "Chimney Sweep",
+      "tradeKey": "general",
+      "baseEquipmentUsd": 55,
+      "baseLaborHours": 1.4,
+      "overheadFactor": 1.24,
+      "permitFraction": 0,
+      "baseDisposalUsd": 15,
+      "spreadLowFactor": 0.82,
+      "spreadHighFactor": 1.25,
+      "modeledNationalDefault": {
+        "lowUsd": 170,
+        "medianUsd": 210,
+        "highUsd": 265
+      },
+      "maintenanceInterval": "Annually before burning season (NFPA 211)",
+      "url": "https://fairrepaircost.com/calculators/chimney-sweep-cost/"
+    },
+    {
+      "slug": "gutter-cleaning-cost",
+      "shortName": "Gutter Cleaning",
+      "tradeKey": "grounds",
+      "baseEquipmentUsd": 35,
+      "baseLaborHours": 1.5,
+      "overheadFactor": 1.2,
+      "permitFraction": 0,
+      "baseDisposalUsd": 18,
+      "spreadLowFactor": 0.84,
+      "spreadHighFactor": 1.24,
+      "modeledNationalDefault": {
+        "lowUsd": 195,
+        "medianUsd": 235,
+        "highUsd": 290
+      },
+      "maintenanceInterval": "Twice per year (Spring & Fall)",
+      "url": "https://fairrepaircost.com/calculators/gutter-cleaning-cost/"
+    },
+    {
+      "slug": "air-duct-cleaning-cost",
+      "shortName": "Air Duct Cleaning",
+      "tradeKey": "hvac",
+      "baseEquipmentUsd": 135,
+      "baseLaborHours": 2.8,
+      "overheadFactor": 1.24,
+      "permitFraction": 0,
+      "baseDisposalUsd": 20,
+      "spreadLowFactor": 0.84,
+      "spreadHighFactor": 1.24,
+      "modeledNationalDefault": {
+        "lowUsd": 415,
+        "medianUsd": 495,
+        "highUsd": 615
+      },
+      "maintenanceInterval": "As needed per EPA guidance (mold, pests, or heavy debris)",
+      "url": "https://fairrepaircost.com/calculators/air-duct-cleaning-cost/"
+    },
+    {
+      "slug": "dryer-vent-cleaning-cost",
+      "shortName": "Dryer Vent Cleaning",
+      "tradeKey": "hvac",
+      "baseEquipmentUsd": 40,
+      "baseLaborHours": 0.9,
+      "overheadFactor": 1.22,
+      "permitFraction": 0,
+      "baseDisposalUsd": 8,
+      "spreadLowFactor": 0.82,
+      "spreadHighFactor": 1.25,
+      "modeledNationalDefault": {
+        "lowUsd": 125,
+        "medianUsd": 155,
+        "highUsd": 195
+      },
+      "maintenanceInterval": "Annually (USFA fire-prevention standard)",
+      "url": "https://fairrepaircost.com/calculators/dryer-vent-cleaning-cost/"
+    },
+    {
+      "slug": "crawl-space-encapsulation-cost",
+      "shortName": "Crawl Space Encapsulation",
+      "tradeKey": "general",
+      "baseEquipmentUsd": 2650,
+      "baseLaborHours": 32,
+      "overheadFactor": 1.25,
+      "permitFraction": 1,
+      "baseDisposalUsd": 240,
+      "spreadLowFactor": 0.84,
+      "spreadHighFactor": 1.26,
+      "modeledNationalDefault": {
+        "lowUsd": 5190,
+        "medianUsd": 6180,
+        "highUsd": 7785
+      },
+      "maintenanceInterval": "Annual dehumidifier filter & seal check",
+      "url": "https://fairrepaircost.com/calculators/crawl-space-encapsulation-cost/"
+    },
+    {
+      "slug": "tree-removal-cost",
+      "shortName": "Tree Removal",
+      "tradeKey": "grounds",
+      "baseEquipmentUsd": 260,
+      "baseLaborHours": 5.5,
+      "overheadFactor": 1.28,
+      "permitFraction": 0.75,
+      "baseDisposalUsd": 110,
+      "spreadLowFactor": 0.8,
+      "spreadHighFactor": 1.32,
+      "modeledNationalDefault": {
+        "lowUsd": 820,
+        "medianUsd": 1025,
+        "highUsd": 1355
+      },
+      "maintenanceInterval": "Inspect hazardous canopy every 2–3 years",
+      "url": "https://fairrepaircost.com/calculators/tree-removal-cost/"
+    },
+    {
+      "slug": "french-drain-cost",
+      "shortName": "French Drain Installation",
+      "tradeKey": "grounds",
+      "baseEquipmentUsd": 1120,
+      "baseLaborHours": 16,
+      "overheadFactor": 1.24,
+      "permitFraction": 0.9,
+      "baseDisposalUsd": 195,
+      "spreadLowFactor": 0.82,
+      "spreadHighFactor": 1.28,
+      "modeledNationalDefault": {
+        "lowUsd": 2495,
+        "medianUsd": 3045,
+        "highUsd": 3900
+      },
+      "maintenanceInterval": "Flush catch basins & pop-up emitters annually",
+      "url": "https://fairrepaircost.com/calculators/french-drain-cost/"
+    },
+    {
+      "slug": "radon-mitigation-cost",
+      "shortName": "Radon Mitigation",
+      "tradeKey": "hvac",
+      "baseEquipmentUsd": 380,
+      "baseLaborHours": 7.5,
+      "overheadFactor": 1.22,
+      "permitFraction": 0.9,
+      "baseDisposalUsd": 35,
+      "spreadLowFactor": 0.84,
+      "spreadHighFactor": 1.32,
+      "modeledNationalDefault": {
+        "lowUsd": 1170,
+        "medianUsd": 1395,
+        "highUsd": 1840
+      },
+      "maintenanceInterval": "Re-test every 2 years (EPA baseline)",
+      "url": "https://fairrepaircost.com/calculators/radon-mitigation-cost/"
+    },
+    {
+      "slug": "sewer-line-camera-inspection-cost",
+      "shortName": "Sewer Camera Inspection",
+      "tradeKey": "plumbing",
+      "baseEquipmentUsd": 110,
+      "baseLaborHours": 1.6,
+      "overheadFactor": 1.24,
+      "permitFraction": 0,
+      "baseDisposalUsd": 20,
+      "spreadLowFactor": 0.82,
+      "spreadHighFactor": 1.34,
+      "modeledNationalDefault": {
+        "lowUsd": 275,
+        "medianUsd": 335,
+        "highUsd": 450
+      },
+      "maintenanceInterval": "Before buying a home or after recurring backups",
+      "url": "https://fairrepaircost.com/calculators/sewer-line-camera-inspection-cost/"
+    },
+    {
+      "slug": "backflow-testing-cost",
+      "shortName": "Backflow Testing",
+      "tradeKey": "plumbing",
+      "baseEquipmentUsd": 28,
+      "baseLaborHours": 0.75,
+      "overheadFactor": 1.2,
+      "permitFraction": 0.22,
+      "baseDisposalUsd": 0,
+      "spreadLowFactor": 0.72,
+      "spreadHighFactor": 1.38,
+      "modeledNationalDefault": {
+        "lowUsd": 100,
+        "medianUsd": 140,
+        "highUsd": 195
+      },
+      "maintenanceInterval": "Annually (Municipal Water Purveyor Rule)",
+      "url": "https://fairrepaircost.com/calculators/backflow-testing-cost/"
+    }
+  ]
+}
