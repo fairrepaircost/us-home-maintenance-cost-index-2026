@@ -207,5 +207,81 @@
     },
     "maintenanceInterval": "Annually (Municipal Water Purveyor Rule)",
     "url": "https://fairrepaircost.com/calculators/backflow-testing-cost/"
+  },
+  {
+    "slug": "water-heater-replacement-cost",
+    "shortName": "Water Heater Replacement",
+    "tradeKey": "plumbing",
+    "baseEquipmentUsd": 980,
+    "baseLaborHours": 4.5,
+    "overheadFactor": 1.22,
+    "permitFraction": 1,
+    "baseDisposalUsd": 65,
+    "spreadLowFactor": 0.8,
+    "spreadHighFactor": 1.32,
+    "modeledNationalDefault": {
+      "lowUsd": 1365,
+      "medianUsd": 1705,
+      "highUsd": 2250
+    },
+    "maintenanceInterval": "Every 8–12 years (Tank) / 15–20 years (Tankless)",
+    "url": "https://fairrepaircost.com/calculators/water-heater-replacement-cost/"
+  },
+  {
+    "slug": "sewer-line-replacement-cost",
+    "shortName": "Sewer Line Replacement",
+    "tradeKey": "plumbing",
+    "baseEquipmentUsd": 1650,
+    "baseLaborHours": 24,
+    "overheadFactor": 1.24,
+    "permitFraction": 2.2,
+    "baseDisposalUsd": 420,
+    "spreadLowFactor": 0.78,
+    "spreadHighFactor": 1.38,
+    "modeledNationalDefault": {
+      "lowUsd": 4185,
+      "medianUsd": 5365,
+      "highUsd": 7405
+    },
+    "maintenanceInterval": "50+ years for PVC; inspect older cast-iron/clay lines",
+    "url": "https://fairrepaircost.com/calculators/sewer-line-replacement-cost/"
+  },
+  {
+    "slug": "sump-pump-replacement-cost",
+    "shortName": "Sump Pump Replacement",
+    "tradeKey": "plumbing",
+    "baseEquipmentUsd": 345,
+    "baseLaborHours": 2.5,
+    "overheadFactor": 1.22,
+    "permitFraction": 0,
+    "baseDisposalUsd": 25,
+    "spreadLowFactor": 0.78,
+    "spreadHighFactor": 1.35,
+    "modeledNationalDefault": {
+      "lowUsd": 535,
+      "medianUsd": 685,
+      "highUsd": 925
+    },
+    "maintenanceInterval": "Every 7–10 years (Test float switch annually)",
+    "url": "https://fairrepaircost.com/calculators/sump-pump-replacement-cost/"
+  },
+  {
+    "slug": "electrical-panel-upgrade-cost",
+    "shortName": "Electrical Panel Upgrade",
+    "tradeKey": "electrical",
+    "baseEquipmentUsd": 1180,
+    "baseLaborHours": 12,
+    "overheadFactor": 1.22,
+    "permitFraction": 1.8,
+    "baseDisposalUsd": 45,
+    "spreadLowFactor": 0.8,
+    "spreadHighFactor": 1.34,
+    "modeledNationalDefault": {
+      "lowUsd": 2315,
+      "medianUsd": 2895,
+      "highUsd": 3880
+    },
+    "maintenanceInterval": "Every 30–40 years (or immediately for obsolete/recalled panels)",
+    "url": "https://fairrepaircost.com/calculators/electrical-panel-upgrade-cost/"
   }
 ]
