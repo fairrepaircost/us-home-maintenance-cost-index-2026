@@ -30,8 +30,10 @@ function compute(serviceSlug, stateCode) {
   const blsWage = st.blsHourlyWageUsd[svc.tradeKey];
   const loadedHourly = Math.round(blsWage * model.wageInflationFactor * model.contractorBurdenFactor);
   const regionalMaterialFactor = 1 + (st.laborMultiplier - 1) * 0.3;
-  const materialsUsd = Math.max(25, Math.round(Math.max(20, svc.baseEquipmentUsd) * regionalMaterialFactor));
-  const rawLabor = svc.baseLaborHours * loadedHourly;
+  const materialBase = svc.baseEquipmentUsd + (svc.defaultMaterialDelta || 0);
+  const hours = Math.max(0.5, (svc.baseLaborHours + (svc.defaultHoursDelta || 0)) * (svc.defaultComplexityMultiplier || 1));
+  const materialsUsd = Math.max(25, Math.round(Math.max(20, materialBase) * regionalMaterialFactor));
+  const rawLabor = hours * loadedHourly;
   const laborUsd = Math.round(rawLabor);
   const overheadUsd = Math.round(rawLabor * (svc.overheadFactor - 1));
   const permitUsd = svc.permitFraction > 0 ? Math.round(st.permitBaseUsd * svc.permitFraction) : 0;
@@ -139,12 +141,19 @@ rl.on('line', (line) => {
     const args = params?.arguments || {};
     if (name === 'estimate_home_repair_cost') {
       const res = compute(args.service_slug, args.state_code);
-      send({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: JSON.stringify(res, null, 2) }] } });
+      send({
+        jsonrpc: '2.0',
+        id,
+        result: {
+          content: [{ type: 'text', text: JSON.stringify(res, null, 2) }],
+          ...(res.error ? { isError: true } : {}),
+        },
+      });
       return;
     }
     if (name === 'check_contractor_quote') {
       const q = Number(args.quoted_amount_usd);
-      if (!Number.isFinite(q) || q <= 0 || q > 500000) {
+      if (!Number.isFinite(q) || Math.round(q) < 1 || q > 500000) {
         send({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: JSON.stringify({ error: 'quoted_amount_usd must be between 1 and 500000' }) }], isError: true } });
         return;
       }
@@ -157,6 +166,15 @@ rl.on('line', (line) => {
       send({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: JSON.stringify({ ...est, quotedAmountUsd: Math.round(q), ...evalRes }, null, 2) }] } });
       return;
     }
+    send({
+      jsonrpc: '2.0',
+      id,
+      result: {
+        content: [{ type: 'text', text: JSON.stringify({ error: `Unknown tool: ${String(name || '')}` }) }],
+        isError: true,
+      },
+    });
+    return;
   }
 
   if (id !== undefined) {
